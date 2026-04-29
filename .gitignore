@@ -1,0 +1,6 @@
+.DS_Store
+*.app/
+backups/
+mac-zh-cn-staging/
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+{
+  "locale": "zh-CN",
+  "_note": "Set this in Claude config.json only if the app bundle has already been patched to accept zh-CN in the locale whitelist."
+}
