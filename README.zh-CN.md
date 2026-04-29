@@ -13,6 +13,7 @@ Claude Desktop macOS 简体中文汉化补丁项目。
 - 支持自动 patch locale whitelist
 - 支持自动 patch 侧边栏硬编码文案
 - 支持同步重建 `.zst` 压缩资源
+- 当前覆盖率统计：Desktop **97.51%** (`352/361`)，Frontend **90.25%** (`11937/13227`)，Statsig **100%** (`46/46`)
 
 ## 快速开始
 
