@@ -7,6 +7,7 @@ Claude Desktop macOS 简体中文汉化补丁项目。
 ## 当前状态
 
 - 当前验证版本：**Claude Desktop 1.5354.0**
+- 版本提示：不同 Claude Desktop 版本不一定能使用这个补丁，后续版本不保证兼容。
 - 支持一键安装
 - 支持回滚
 - 支持自动 patch locale whitelist

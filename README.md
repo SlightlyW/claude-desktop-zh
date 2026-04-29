@@ -16,6 +16,8 @@ A macOS zh-CN patch project for Claude Desktop.
 
 当前验证版本：**Claude Desktop 1.5354.0**
 
+> Version note / 版本提示：Different Claude Desktop versions may not work with this patch. Future versions are not guaranteed to be compatible. / 不同 Claude Desktop 版本不一定能使用这个补丁，后续版本不保证兼容。
+
 ## What this repo includes
 
 - One-command install script
