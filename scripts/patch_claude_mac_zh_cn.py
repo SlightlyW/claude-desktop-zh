@@ -46,7 +46,6 @@ SIDEBAR_REPLACEMENTS = {
     'const Fl="Recents"': 'const Fl="最近"',
     'children:["View all",lr.jsx(Le,{name:"CaretRight",size:"xsmall"})]':
         'children:["查看全部",lr.jsx(Le,{name:"CaretRight",size:"xsmall"})]',
-    'Bl="Untitled"': 'Bl="未命名"',
     '"Drag to pin"': '"拖动以固定"',
     '"Let go"': '"松手即可"',
     '"Drop here"': '"拖到这里"',
